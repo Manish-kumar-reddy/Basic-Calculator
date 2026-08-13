@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="appbar">Calculator</header>
+
+    <main class="calculator">
+      <section class="display-area">
+        <div id="equation" class="equation"></div>
+        <div id="display" class="result">0</div>
+      </section>
+
+      <div class="divider"></div>
+
+      <section class="keypad">
+        <button class="number" onclick="press('7')">7</button>
+        <button class="number" onclick="press('8')">8</button>
+        <button class="number" onclick="press('9')">9</button>
+        <button class="operator" onclick="press('/')">/</button>
+
+        <button class="number" onclick="press('4')">4</button>
+        <button class="number" onclick="press('5')">5</button>
+        <button class="number" onclick="press('6')">6</button>
+        <button class="operator" onclick="press('*')">x</button>
+
+        <button class="number" onclick="press('1')">1</button>
+        <button class="number" onclick="press('2')">2</button>
+        <button class="number" onclick="press('3')">3</button>
+        <button class="operator" onclick="press('-')">-</button>
+
+        <button class="clear" onclick="press('C')">C</button>
+        <button class="number" onclick="press('0')">0</button>
+        <button class="equals" onclick="press('=')">=</button>
+        <button class="operator" onclick="press('+')">+</button>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
